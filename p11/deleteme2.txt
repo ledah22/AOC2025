@@ -1,0 +1,227 @@
+word svr is 18098
+word aaa is 0
+word aaa is 0
+word aaa is 0
+word bbb is 1057
+word bbb is 1057
+word bbb is 1057
+word aaa is 0
+word fft is 19621
+word fft is 19621
+word fft is 19621
+word fft is 19621
+word ccc is 2114
+word ccc is 2114
+word ccc is 2114
+word bbb is 1057
+word tty is 25203
+word tty is 25203
+word tty is 25203
+word tty is 25203
+word ccc is 2114
+word ccc is 2114
+word ccc is 2114
+word ccc is 2114
+word ddd is 3171
+word ddd is 3171
+word ddd is 3171
+word eee is 4228
+word eee is 4228
+word eee is 4228
+word ddd is 3171
+word hub is 1671
+word hub is 1671
+word hub is 1671
+word hub is 1671
+word fff is 5285
+word fff is 5285
+word fff is 5285
+word eee is 4228
+word dac is 2051
+word dac is 2051
+word dac is 2051
+word dac is 2051
+word fff is 5285
+word fff is 5285
+word fff is 5285
+word fff is 5285
+word ggg is 6342
+word ggg is 6342
+word ggg is 6342
+word hhh is 7399
+word hhh is 7399
+word hhh is 7399
+word ggg is 6342
+word out is 20110
+word out is 20110
+word out is 20110
+word hhh is 7399
+word out is 20110
+word out is 20110
+word out is 20110
+word svr is 18098
+word svr is 18098
+word out is 20110
+Processing 20110
+New vals 1 0 0 0
+Potential prev 6342
+Passed
+Processing 6342
+New vals 1 0 0 0
+Potential prev 5285
+Passed
+Processing 5285
+New vals 1 0 0 0
+Potential prev 1671
+Passed
+Processing 1671
+New vals 1 0 0 0
+Potential prev 3171
+Passed
+Processing 3171
+New vals 1 0 0 0
+Potential prev 2114
+Passed
+Processing 2114
+New vals 1 0 0 0
+Potential prev 19621
+Passed
+Processing 19621
+New vals 0 0 1 0
+Potential prev 0
+Passed
+Processing 0
+New vals 0 0 1 0
+Potential prev 18098
+Passed
+Processing 18098
+New vals 0 0 1 0
+Potential prev 25203
+Passed
+Processing 25203
+New vals 1 0 0 0
+Potential prev 1057
+Passed
+Processing 1057
+New vals 1 0 0 0
+Potential prev 18098
+Passed
+Processing 18098
+New vals 1 0 1 0
+Potential prev 2051
+Passed
+Processing 2051
+New vals 0 1 0 0
+Potential prev 4228
+Passed
+Processing 4228
+New vals 0 1 0 0
+Potential prev 2114
+Passed
+Processing 2114
+New vals 1 1 0 0
+Potential prev 19621
+Passed
+Processing 19621
+New vals 0 0 1 1
+Potential prev 0
+Passed
+Processing 0
+New vals 0 0 2 1
+Potential prev 18098
+Passed
+Processing 18098
+New vals 1 0 3 1
+Potential prev 25203
+Passed
+Processing 25203
+New vals 2 1 0 0
+Potential prev 1057
+Passed
+Processing 1057
+New vals 3 1 0 0
+Potential prev 18098
+Passed
+Processing 18098
+New vals 4 1 3 1
+Potential prev 7399
+Passed
+Processing 7399
+New vals 1 0 0 0
+Potential prev 5285
+Passed
+Processing 5285
+New vals 2 0 0 0
+Potential prev 1671
+Passed
+Processing 1671
+New vals 3 0 0 0
+Potential prev 3171
+Passed
+Processing 3171
+New vals 4 0 0 0
+Potential prev 2114
+Passed
+Processing 2114
+New vals 5 1 0 0
+Potential prev 19621
+Passed
+Processing 19621
+New vals 0 0 1 2
+Potential prev 0
+Passed
+Processing 0
+New vals 0 0 3 3
+Potential prev 18098
+Passed
+Processing 18098
+New vals 4 1 6 4
+Potential prev 25203
+Passed
+Processing 25203
+New vals 7 2 0 0
+Potential prev 1057
+Passed
+Processing 1057
+New vals 10 3 0 0
+Potential prev 18098
+Passed
+Processing 18098
+New vals 14 4 6 4
+Potential prev 2051
+Passed
+Processing 2051
+New vals 0 3 0 0
+Potential prev 4228
+Passed
+Processing 4228
+New vals 0 4 0 0
+Potential prev 2114
+Passed
+Processing 2114
+New vals 5 5 0 0
+Potential prev 19621
+Passed
+Processing 19621
+New vals 0 0 1 7
+Potential prev 0
+Passed
+Processing 0
+New vals 0 0 4 10
+Potential prev 18098
+Passed
+Processing 18098
+New vals 14 4 10 14
+Potential prev 25203
+Passed
+Processing 25203
+New vals 12 7 0 0
+Potential prev 1057
+Passed
+Processing 1057
+New vals 22 10 0 0
+Potential prev 18098
+Passed
+Processing 18098
+New vals 36 14 10 14
+Sol2 is 14
